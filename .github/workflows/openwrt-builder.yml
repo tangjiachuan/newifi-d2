@@ -52,6 +52,8 @@ jobs:
         sudo timedatectl set-timezone "$TZ"
         sudo mkdir -p /workdir
         sudo chown $USER:$GROUPS /workdir
+        # 修复 Git 目录所有权问题，避免 exit code 128
+        git config --global --add safe.directory '*'
 
     - name: Clone source code
       working-directory: /workdir
