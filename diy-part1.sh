@@ -18,7 +18,16 @@
 #echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
 
 
+# Add a feed source
+echo 'src-git helloworld https://github.com/fw876/helloworld' >>feeds.conf.default
+echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
+
+# 拉取 kenzok8 常用综合插件库（作为 feed 源，而不是独立克隆）
+echo 'src-git kenzo https://github.com/kenzok8/openwrt-packages' >>feeds.conf.default
+echo 'src-git small https://github.com/kenzok8/small' >>feeds.conf.default
+
+
 
 # 拉取 kenzok8 常用综合插件库 (可选，包含 PassWall / SSRP / 常用工具等)
-git clone --depth=1 https://github.com package/kenzok8-packages
-git clone --depth=1 https://github.com package/kenzok8-small
+#git clone --depth=1 https://github.com package/kenzok8-packages
+#git clone --depth=1 https://github.com package/kenzok8-small
